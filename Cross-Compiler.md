@@ -21,14 +21,18 @@ Once you've done the initial create project steps, you should never need to do a
 
 Now that you've created your project head over to the [manual re-mapper](https://github.com/CJ-SPT/ReCodeIt/wiki/Manual-Re%E2%80%90Mapper) to create mappings to use with your project.
 
-We're back on the re-mapper screen now, make sure you have `Use Active Project Mappings` selected. it should show something like the following. ![image](https://github.com/CJ-SPT/ReCodeIt/assets/161484149/56a07a15-5466-483f-b48f-ae2e8ba666aa)
+We're back on the re-mapper screen now, make sure you have `Use Active Project Mappings` selected. it should show something like the following. 
+
+![image](https://github.com/CJ-SPT/ReCodeIt/assets/161484149/56a07a15-5466-483f-b48f-ae2e8ba666aa)
 
 `Project Mode` means we're editing remaps associated with the project file and not a free standing mapping file, as indicated by the text field.
 
-Now add all your remaps. 
+Add all your remaps and generate your remapped reference from the `Cross Compiler` tab. It will re-map a new reference `dll` for you to use and place it in your chosen dependency directory.
 
-**NOTE: DO NOT** generate your remap from this screen. only do so from the `Cross Compiler` tab's `Generate Remapped Reference` button. 
+Once ready to compile, press the `Compile Project` button and the built `dll` will be placed in the folder you specified.
 
-Now generate your remapped reference from the `Cross Compiler` tab. It will re-map a new reference dll for you to use and place it in your chosen dependency directory.
+# Notes/Warnings
 
-Once ready to compile, press the `Compile Project` button and the built dll will be placed in the folder you specified.
+- **DO NOT** generate your remap from the remap editor. only do so from the `Cross Compiler's` `Generate Remapped Reference` button. 
+- **DO NOT** move, delete or in any way edit the `ReCodeItProj.json` file under any circumstances, you could have to set up your project all over again.
+- You do not need to regenerate your remapped reference if you have not changed any mappings. It only needs done if you update your projects mappings.
