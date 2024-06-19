@@ -36,3 +36,4 @@ Once ready to compile, press the `Compile Project` button and the built `dll` wi
 - **DO NOT** generate your remap from the remap editor. only do so from the `Cross Compiler's` `Generate Remapped Reference` button. 
 - **DO NOT** move, delete or in any way edit the `ReCodeItProj.json` file under any circumstances, you could have to set up your project all over again.
 - You do not need to regenerate your remapped reference if you have not changed any mappings. It only needs done if you update your projects mappings.
+- you do not need to build your original project in which you are writing code, ReCodeIt handles everything for you.
