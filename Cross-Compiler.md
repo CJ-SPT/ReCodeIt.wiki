@@ -21,8 +21,7 @@ Once you've done the initial create project steps, you should never need to do a
 
 Now that you've created your project head over to the [manual re-mapper](https://github.com/CJ-SPT/ReCodeIt/wiki/Manual-Re%E2%80%90Mapper) to create mappings to use with your project.
 
-We're back on the re-mapper screen now, make sure you have `Use Active Project Mappings` selected. it should show something like the following. 
-![image](https://github.com/CJ-SPT/ReCodeIt/assets/161484149/56a07a15-5466-483f-b48f-ae2e8ba666aa)
+We're back on the re-mapper screen now, make sure you have `Use Active Project Mappings` selected. it should show something like the following. ![image](https://github.com/CJ-SPT/ReCodeIt/assets/161484149/56a07a15-5466-483f-b48f-ae2e8ba666aa)
 
 `Project Mode` means we're editing remaps associated with the project file and not a free standing mapping file, as indicated by the text field.
 
