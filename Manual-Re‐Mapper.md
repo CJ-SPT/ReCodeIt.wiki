@@ -2,7 +2,7 @@
 
 ![image](https://github.com/CJ-SPT/ReCodeIt/assets/161484149/80a94b31-8414-4b45-b070-150d29e7bc7c)
 
-The manual re-mapper uses branch searching to come up with results based on inputs you give it. As shown above, the interface is daunting at first. Its really quite simple. You load a mapping file (On the first run, it will load a blank mapping file for you). Then you create re-maps and add them to the list using the GUI. T
+The manual re-mapper uses branch searching to come up with results based on inputs you give it. As shown above, the interface is daunting at first. Its really quite simple. You load a mapping file (On the first run, it will load a blank mapping file for you). Then you create re-maps and add them to the list using the GUI.
 
 he most important thing to note is everything is auto-saved for you. There is never a need to press a save button.
 
