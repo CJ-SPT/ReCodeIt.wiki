@@ -5,3 +5,6 @@ Welcome to the ReCodeIt wiki, ReCodeIt is an assembly re-mapper that hosts a man
 - Other wiki pages in this wiki.
 - The `Templates` folder of the repository contains commented templates of both the settings and mapping template.
 
+# Support me
+If you want to support the project you [buy me a coffee!](https://ko-fi.com/dirtbikercj)
+
