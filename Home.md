@@ -6,5 +6,5 @@ Welcome to the ReCodeIt wiki, ReCodeIt is an assembly re-mapper that hosts a man
 - The `Templates` folder of the repository contains commented templates of both the settings and mapping template.
 
 # Support me
-If you want to support the project you [buy me a coffee!](https://ko-fi.com/dirtbikercj)
+If you want to support the project you can [buy me a coffee!](https://ko-fi.com/dirtbikercj)
 
