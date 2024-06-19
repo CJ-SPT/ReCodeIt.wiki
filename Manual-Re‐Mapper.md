@@ -43,6 +43,8 @@ If you wanted to re-name the type `Foo` you might think that a direct rename mig
 
 - At a minimum there are only 3 required fields; `New Name`, `Original Name`, and `Force Rename`. These three options combined allow you to specifically target classes for rename without generating a pattern for it. This is not recommended and only should be used when there is no other choice.
 
+- Original name is not required if you use pattern matching, it can be left blank. Alternatively you can place the original name there anyway to store it with the mapping to know what the original type was.
+
 - The preferred way of doing it is by creating a search pattern as explained above. The search algorithm is non-forgiving, it will do **exactly** what you tell it too. tldr; you get what you ask for. If you don't need a parameter, leave it disabled.  Assume everything is disabled on the page unless you interact with it.
 
 - For local re-maps used with the cross compiler, it is not recommended to publicize and unseal your reference project. It can cause issues at runtime due to protection levels of code being different than at compile time. Just don't do it.
@@ -51,4 +53,4 @@ If you wanted to re-name the type `Foo` you might think that a direct rename mig
 
 - When you are ready to re-map, select your target assembly and output paths and press `Run Remap` to generated a re-mapped assembly.
 
-- You can switch between standalone mapping mode, or project based mappings using the `Use Active Project Mappings` checkbox, explained further in the Cross Compiler section.
+- You can switch between standalone mapping mode, or project based mappings using the `Use Active Project Mappings` checkbox, explained further in the [Cross Compiler](https://github.com/CJ-SPT/ReCodeIt/wiki/Cross-Compiler) section.
