@@ -3,6 +3,7 @@ Welcome to the ReCodeIt wiki, ReCodeIt is an assembly re-mapper that hosts a man
 
 # Where to find additional resources
 - [Manual Re-Mapper](https://github.com/CJ-SPT/ReCodeIt/wiki/Manual-Re%E2%80%90Mapper)
+- [Cross Compiler](https://github.com/CJ-SPT/ReCodeIt/wiki/Cross-Compiler)
 - The `Templates` folder of the repository contains commented templates of both the settings and mapping template.
 
 # Support me
