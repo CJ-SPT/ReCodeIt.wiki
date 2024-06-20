@@ -37,3 +37,4 @@ Once ready to compile, press the `Compile Project` button and the built `dll` wi
 - **DO NOT** move, delete or in any way edit the `ReCodeItProj.json` file under any circumstances, you could have to set up your project all over again.
 - You do not need to regenerate your remapped reference if you have not changed any mappings. It only needs done if you update your projects mappings.
 - You do not need to build your original project in which you are writing code, ReCodeIt handles everything for you.
+- You can right click on your project in visual studio, go toward and the bottom and find `Load Entire Dependency Tree` to reload your project and dependencies to refresh Intellisense after updating mappings.
