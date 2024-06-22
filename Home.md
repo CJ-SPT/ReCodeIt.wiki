@@ -4,6 +4,7 @@ Welcome to the ReCodeIt wiki, ReCodeIt is an assembly re-mapper that hosts a man
 # Where to find additional resources
 - [Manual Re-Mapper](https://github.com/CJ-SPT/ReCodeIt/wiki/Manual-Re%E2%80%90Mapper)
 - [ReCodeIt CLI](https://github.com/CJ-SPT/ReCodeIt/wiki/ReCodeIt-CLI)
+- [Automatic Mapper](https://github.com/CJ-SPT/ReCodeIt/wiki/Automatic-Re‐Mapper)
 - [Cross Compiler](https://github.com/CJ-SPT/ReCodeIt/wiki/Cross-Compiler)
 
 
