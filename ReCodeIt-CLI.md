@@ -2,10 +2,18 @@
 
 ![image](https://github.com/CJ-SPT/ReCodeIt/assets/161484149/5e6cd3e0-b8ae-4bac-83a1-f4e4f47a2135)
 
+The ReCodeIt CLI application is essentially a telephone between the core of ReCodeIt and the rest of your pc. It allows you to invoke the important features of ReCodeIt from anywhere in your console. Before using it, you **must** run the GUI application at-least once for initial settings to be created and registry paths stored. After that's complete you can move the CLI `ReCodeIt.exe` to a folder on your system path for global use.
+
 # ReMap Command
 
 ![image](https://github.com/CJ-SPT/ReCodeIt/assets/161484149/c9a20bba-362d-4caf-b516-107a9fee23be)
 
+The ReMap command is used to take a set of generated remaps, either through manually building it with the json template, or with the GUI and re-target types to be of different kind. It has 3 required parameters;
+
+- mappingjsonpath: This is the path to your mapping.json file
+- assemblypath: this is the path to the assembly you wish to re-map. The folder must contain all references it needs in order to be resolved.
+- publicize: The re-mapper will publicize all types, methods, and properties.
+- rename: the re-mapper will rename all changed types variable names to be of the changed type name.
 
 # Build Command
 
