@@ -4,6 +4,12 @@
 
 The ReCodeIt CLI application is essentially a telephone between the core of ReCodeIt and the rest of your pc. It allows you to invoke the important features of ReCodeIt from anywhere in your console. Before using it, you **must** run the GUI application at-least once for initial settings to be created and registry paths stored. After that's complete you can move the CLI `ReCodeIt.exe` to a folder on your system path for global use.
 
+# DeObfuscate Command
+
+![image](https://github.com/CJ-SPT/ReCodeIt/assets/161484149/f805ae41-4d9e-4b6a-a845-538497e5a50b)
+
+The DeObfuscate command takes an obfuscated .net assembly, run it through [de4dot](https://github.com/de4dot/de4dot) and places a cleaned dll in the folder the original assembly resided in. It has one parameter. The path to the assembly. The assemblies location, **MUST** contain all references that it needs in order to be resolved.
+
 # ReMap Command
 
 ![image](https://github.com/CJ-SPT/ReCodeIt/assets/161484149/c9a20bba-362d-4caf-b516-107a9fee23be)
