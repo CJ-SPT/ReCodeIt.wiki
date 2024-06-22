@@ -1,6 +1,6 @@
 # Manual Re-Mapper
 
-![image](https://github.com/CJ-SPT/ReCodeIt/assets/161484149/80a94b31-8414-4b45-b070-150d29e7bc7c)
+![image](https://github.com/CJ-SPT/ReCodeIt/assets/161484149/e7bce5af-3248-4ad0-8d01-9b63b178461e)
 
 The manual re-mapper uses branch searching to come up with results based on inputs you give it. As shown above, the interface is daunting at first. Its really quite simple. You load a mapping file (On the first run, it will load a blank mapping file for you). Then you create re-maps and add them to the list using the GUI.
 
